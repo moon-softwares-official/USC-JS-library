@@ -1,0 +1,10 @@
+USC-H4K9-XP2M=https://google.com
+USC-7NQ1-RD8A=https://youtube.com
+USC-M5ZT-3KLV=https://wikipedia.org
+USC-8P2X-F9QR=https://github.com
+USC-A7D4-K9XM=https://openai.com
+USC-Q2WR-T8PL=https://example.com
+USC-N6VB-3KJH=https://mozilla.org
+USC-Z8XC-4MNP=https://stackoverflow.com
+USC-R5TY-7HGF=https://archive.org
+USC-L9OP-2QWE=https://duckduckgo.com
